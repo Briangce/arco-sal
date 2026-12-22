@@ -1,0 +1,20 @@
+name: Solicitar uma licença Arco Sal
+description: Inicie um pedido sem informar dados privados.
+title: Interesse em licença comercial Arco Sal
+body:
+  - type: dropdown
+    id: modelo
+    attributes:
+      label: Modelo de licença
+      options:
+        - Um projeto ou marca
+        - Estúdio com até cinco projetos
+    validations:
+      required: true
+  - type: input
+    id: empresa
+    attributes:
+      label: Nome público do projeto ou estúdio
+      description: Não informe telefone, e-mail privado ou dados de pagamento.
+    validations:
+      required: true
